@@ -1,5 +1,3 @@
-# How to use Inferno3D
-
 The first thing you will see after launching Inferno3D is the main screen.
 Here you can configure your fire simulation:
 
