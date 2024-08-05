@@ -175,5 +175,6 @@ If you are satisfied with your result, press the Export button to export the ima
 > [!TIP]
 > Render your explosion!
 > You may want to set the Skip Frames to something like 15, to capture more of the smoke dissipating.
+> If you like it, save it with the export button!
 
 
