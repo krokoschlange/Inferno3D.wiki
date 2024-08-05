@@ -18,7 +18,7 @@ Use the following for navigating the 3D view:
 * Shit + Middle Mouse + Drag: Shift the view
 
 At the top left of the 3D view there is a menu where you can adjust the 3D view.
-* The Preview toggle enables the preview which shows how your simulation will appear in the spritesheet.
+* The Preview toggle enables the preview of the rendering camera which shows how your simulation will appear in the spritesheet.
 * The Pause toggle pauses the simulation.
 * The other options allow you to preview the different render passes.
 
@@ -29,7 +29,11 @@ At the top left of the 3D view there is a menu where you can adjust the 3D view.
 
 Around the simulation you can see two white boxes.
 The bigger one shows the simulation domain - the simulation is limited to this box.
-The smaller box shows the position and size of the rendering camera, more on that later.
+The smaller box shows the position and size of the rendering camera, which is used to render the spritesheet.
+
+> [!IMPORTANT]
+> The rendering camera always looks in the -Z direction!
+> Plan your simulation accordingly!
 
 On the left you can see a list of sources.
 Sources continuously add smoke and fuel to the simulation.
