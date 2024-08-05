@@ -126,7 +126,7 @@ At the top of the timeline there is
 
 To the left you can adjust Warmup and Length.
 1. Warmup is the amount of frames simulated before rendering starts. These frames will not appear in the final spritesheet. They have negative numbers in the timeline.
-2. Length the length of the animation timeline. This just affects how long animations can be.
+2. Length the length of the animation timeline. This just affects how long animations can be (the simulation runs indefinitely).
 
 Parameters which can be animated have a small diamond symbol next to them.
 * If the diamond is gray, the property is not animated.
@@ -145,7 +145,7 @@ If you want to move the keyframe to another frame, click and drag it in the time
 > 2. Select your source, go to its properties and create a keyframe for the Fuel Rate.
 > 3. Go to frame 15 and add another Fuel Rate keyframe.
 > 4. Go to frame 16, adjust set the Fuel Rate to 0 and add a keyframe.
-> 5. Go to frame -2,  set the Fuel Rate to 0 and add a keyframe.
+> 5. Go to frame -2, set the Fuel Rate to 0 and add a keyframe.
 
 > [!NOTE]
 > The reason for using frame -1 as start is that otherwise frame 0 would be empty (no fire or smoke).
